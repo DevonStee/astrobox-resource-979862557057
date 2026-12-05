@@ -3,7 +3,7 @@
     "id": "979862557057",
     "restype": "watchface",
     "name": "MD TUNNEL",
-    "description": "MD TUNNEL_层叠纸洞_蓝与陶土\n蓝色洞底看小时, 陶土色洞底看分钟, 像两块挖空的纸.\n目前支持小米手环 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\n更新：做了手环 9 Pro / 10 Pro 版，也加了 REDMI Watch 6 版，日期下加了电量\n想看动态效果、AOD 和使用方法, 可以移步小红书 @叫我Brin就好",
+    "description": "## 本次更新\n\n- 新增 **小米手环 9**\n\n## 支持设备\n\n- 小米手环 10 / 11(含 NFC)\n- 小米手环 9\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## 说明\n\nMD TUNNEL_层叠纸洞_蓝与陶土\n\n蓝色洞底看小时, 陶土色洞底看分钟, 像两块挖空的纸.\n\n更新：做了手环 9 Pro / 10 Pro 版，也加了 REDMI Watch 6 版，日期下加了电量\n\n想看动态效果、AOD 和使用方法, 可以移步小红书 @叫我Brin就好",
     "preview": [
       "media/00-预览-RW6-Pro.webp",
       "media/03-预览-功能状态.png",
@@ -26,6 +26,11 @@
     }
   ],
   "downloads": {
+    "xmb9": {
+      "version": "0.0.1",
+      "file_name": "downloads/MD Tunnel Band9.face",
+      "versionCode": 1
+    },
     "xmb10": {
       "version": "0.0.1",
       "file_name": "downloads/MD Tunnel Band 10.face",
