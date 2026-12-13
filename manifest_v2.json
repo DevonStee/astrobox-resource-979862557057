@@ -114,6 +114,10 @@
       "en": {
         "name": "MD TUNNEL",
         "description": "## This update\n\n- Added **Xiaomi Smart Band 9**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## About\n\nMD TUNNEL — layered paper holes, blue and terracotta\n\nRead the hour from the blue bottom of the hole and the minute from the terracotta one, like two pieces of cut-out paper.\n\nUpdate: made Smart Band 9 Pro / 10 Pro versions, also added a REDMI Watch 6 version, and added battery level under the date\n\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "MD TUNNEL",
+        "description": "## 今回の更新\n\n- **Xiaomi Smart Band 9** に対応しました\n\n## 対応デバイス\n\n- Xiaomi Smart Band 10 / 11（NFC版含む）\n- Xiaomi Smart Band 9\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## 説明\n\nMD TUNNEL — 重なった紙の穴、青とテラコッタ\n\n青い穴の底で時、テラコッタ色の穴の底で分を読みます。くり抜いた2枚の紙のようです。\n\n更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加し、日付の下にバッテリー残量を加えました。\n\n動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
